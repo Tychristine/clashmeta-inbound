@@ -9,7 +9,7 @@ proxies:
     flow: "xtls-rprx-vision"
     tls: true
     servername: ""
-    alpn: ["h2", "http/1.1"]
+    alpn: ["h2"]
     client-fingerprint: "chrome"
     network: "xhttp"
     xhttp-opts:
