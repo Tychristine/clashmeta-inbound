@@ -11,3 +11,5 @@ proxies:
     sni: "test.com" #JLS Sni
     zero-rtt: true
     alpn: [h3]
+    up: "100 Mbps"
+    down: "100 Mbps"

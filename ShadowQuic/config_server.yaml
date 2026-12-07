@@ -12,3 +12,6 @@ listeners:
       addr: "test.com:443" # JLS目标网站
       sni: "test.com"
     alpn: ["h3"]
+    zero-rtt: true
+    up: "100 Mbps"
+    down: "100 Mbps"
